@@ -1,32 +1,34 @@
 <p align="center">
-  <img src="https://360elevate.com/wp-content/uploads/2026/07/360_logo.webp" alt="360 Elevate" width="220">
+  <a href="https://360elevate.com"><img src="assets/hero.svg" width="100%" alt="360 Elevate: one team to elevate your business"></a>
 </p>
-
-<h1 align="center">360 Elevate</h1>
-
-<p align="center"><b>One team for your website, your marketing, your AI, and your pipeline.</b></p>
 
 <p align="center">
-  <a href="https://360elevate.com">Website</a> ·
-  <a href="https://360elevate.com/about-us/">About</a> ·
-  <a href="https://360elevate.com/contact/">Contact</a>
+  <a href="https://360elevate.com"><img src="https://img.shields.io/badge/Visit_360elevate.com-4F2D9F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://wa.me/8801973132652"><img src="https://img.shields.io/badge/WhatsApp_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="tel:+8801816701897"><img src="https://img.shields.io/badge/+880_1816_701897-0B6FBF?style=for-the-badge&logoColor=white" alt="Call"></a>
 </p>
 
----
+<h2 align="center">✨ What we do</h2>
 
-We help businesses grow with web design, digital marketing, lead generation and AI automation, all under one roof. **15+ years in business and 3,000+ projects completed.**
+<p align="center">
+  <a href="https://360elevate.com/web-design-development/"><img src="assets/web.svg" width="49%" alt="Web Design and Development"></a>
+  <a href="https://360elevate.com/digital-marketing/"><img src="assets/marketing.svg" width="49%" alt="Digital Marketing"></a>
+</p>
+<p align="center">
+  <a href="https://360elevate.com/lead-generation/"><img src="assets/leads.svg" width="49%" alt="Lead Generation"></a>
+  <a href="https://360elevate.com/ai-automation/"><img src="assets/ai.svg" width="49%" alt="AI Automation"></a>
+</p>
 
-### What we do
+<h2 align="center">🚀 By the numbers</h2>
 
-| | Service | |
-|---|---|---|
-| 🌐 | [**Web Design & Development**](https://360elevate.com/web-design-development/) | Custom websites and online stores |
-| 📈 | [**Digital Marketing**](https://360elevate.com/digital-marketing/) | SEO, Google Ads, paid social, email and WhatsApp marketing |
-| 🎯 | [**Lead Generation**](https://360elevate.com/lead-generation/) | Cold email, LinkedIn, calling and landing pages |
-| 🤖 | [**AI Automation**](https://360elevate.com/ai-automation/) | 24/7 sales chatbots, AI content, SEO auto-fix |
+<p align="center"><img src="assets/stats.svg" width="100%" alt="15+ years, 3,000+ projects, 4 services in one team, under 1 week onboarding"></p>
 
-### Get in touch
+<br>
 
-📍 9th floor, Plot 24/1-2, Mirpur Road, Shyamoli, Dhaka 1207, Bangladesh<br>
-📞 [+880 1816 701897](tel:+8801816701897)<br>
-💬 [WhatsApp +880 1973 132652](https://wa.me/8801973132652)
+<p align="center">
+  <a href="https://360elevate.com"><img src="https://360elevate.com/wp-content/uploads/2026/07/360_logo.webp" width="150" alt="360 Elevate logo"></a>
+  <br>
+  <sub>📍 9th floor, Plot 24/1-2, Mirpur Road, Shyamoli, Dhaka 1207, Bangladesh</sub>
+  <br><br>
+  <a href="https://360elevate.com/contact/"><img src="https://img.shields.io/badge/Let's_build_something_together_→-F5B335?style=for-the-badge" alt="Get in touch"></a>
+</p>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" role="img" aria-label="360 Elevate: one team for your website, your marketing, your AI and your pipeline">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B145F"/><stop offset=".5" stop-color="#4F2D9F"/><stop offset="1" stop-color="#0B6FBF"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity=".28"/></linearGradient>
+  <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#FFD57A"/><stop offset="1" stop-color="#F5B335"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#F5B335" stop-opacity=".55"/><stop offset="1" stop-color="#F5B335" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="1200" height="370" rx="28"/></clipPath>
+</defs>
+<style>
+  .p{animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-22px);opacity:1}}
+  .w{opacity:0;animation:word 12s infinite}
+  @keyframes word{0%{opacity:0;transform:translateY(12px)}4%,22%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-10px)}}
+  .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 6s ease-in-out infinite}
+  @keyframes grow{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1)}}
+  .line{stroke-dasharray:620;animation:draw 6s ease-in-out infinite}
+  @keyframes draw{0%{stroke-dashoffset:620}45%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-620}}
+  .glow{animation:pulse 4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.w:first-of-type{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="370" fill="url(#bg)"/>
+  <circle cx="1040" cy="90" r="260" fill="url(#glow)" class="glow"/>
+  <circle cx="60" cy="-20" r="230" fill="#fff" fill-opacity=".04"/>
+  <circle class="p" cx="90" cy="300" r="4" fill="#F5B335" style="animation-delay:0s"/><circle class="p" cx="210" cy="70" r="3" fill="#fff" style="animation-delay:1.2s"/><circle class="p" cx="430" cy="330" r="3" fill="#7DC4FF" style="animation-delay:2.1s"/><circle class="p" cx="620" cy="50" r="4" fill="#F5B335" style="animation-delay:0.6s"/><circle class="p" cx="770" cy="320" r="3" fill="#fff" style="animation-delay:1.7s"/><circle class="p" cx="1110" cy="270" r="4" fill="#7DC4FF" style="animation-delay:0.3s"/><circle class="p" cx="1030" cy="40" r="3" fill="#F5B335" style="animation-delay:2.6s"/><circle class="p" cx="340" cy="190" r="2" fill="#fff" style="animation-delay:3s"/>
+  <text x="72" y="92" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="6" fill="#F5B335">360 ELEVATE</text>
+  <text x="70" y="160" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">One team to</text>
+  <text x="70" y="226" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">elevate <tspan fill="url(#gold)">your business</tspan></text>
+  <g class="w" style="animation-delay:0s"><rect x="72" y="262" width="380" height="48" rx="24" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".25"/><circle cx="100" cy="286" r="8" fill="#F5B335"/><text x="122" y="294" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#fff">Web Design &amp; Development</text></g><g class="w" style="animation-delay:3s"><rect x="72" y="262" width="380" height="48" rx="24" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".25"/><circle cx="100" cy="286" r="8" fill="#F5B335"/><text x="122" y="294" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#fff">Digital Marketing</text></g><g class="w" style="animation-delay:6s"><rect x="72" y="262" width="380" height="48" rx="24" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".25"/><circle cx="100" cy="286" r="8" fill="#F5B335"/><text x="122" y="294" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#fff">Lead Generation</text></g><g class="w" style="animation-delay:9s"><rect x="72" y="262" width="380" height="48" rx="24" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".25"/><circle cx="100" cy="286" r="8" fill="#F5B335"/><text x="122" y="294" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#fff">AI Automation</text></g>
+  <g transform="translate(790,0)">
+    <rect class="bar" x="20"  y="235" width="54" height="95"  rx="12" fill="url(#bar)"/>
+    <rect class="bar" x="104" y="190" width="54" height="140" rx="12" fill="url(#bar)" style="animation-delay:.4s"/>
+    <rect class="bar" x="188" y="142" width="54" height="188" rx="12" fill="url(#bar)" style="animation-delay:.8s"/>
+    <rect class="bar" x="272" y="92"  width="54" height="238" rx="12" fill="url(#bar)" style="animation-delay:1.2s"/>
+    <path class="line" d="M10 260 C90 250 110 200 160 190 S250 160 270 110 S320 60 350 40" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M318 32 L366 22 L356 70 Z" fill="#F5B335" class="glow"/>
+  </g>
+</g>
+</svg>
