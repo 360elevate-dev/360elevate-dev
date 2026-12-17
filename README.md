@@ -10,14 +10,7 @@
 
 <h2 align="center">✨ What we do</h2>
 
-<p align="center">
-  <a href="https://360elevate.com/web-design-development/"><img src="assets/web.svg" width="49%" alt="Web Design and Development"></a>
-  <a href="https://360elevate.com/digital-marketing/"><img src="assets/marketing.svg" width="49%" alt="Digital Marketing"></a>
-</p>
-<p align="center">
-  <a href="https://360elevate.com/lead-generation/"><img src="assets/leads.svg" width="49%" alt="Lead Generation"></a>
-  <a href="https://360elevate.com/ai-automation/"><img src="assets/ai.svg" width="49%" alt="AI Automation"></a>
-</p>
+<p align="center"><a href="https://360elevate.com/web-design-development/"><img src="assets/web.svg" width="50%" align="top" alt="Web Design and Development"></a><a href="https://360elevate.com/digital-marketing/"><img src="assets/marketing.svg" width="50%" align="top" alt="Digital Marketing"></a><a href="https://360elevate.com/lead-generation/"><img src="assets/leads.svg" width="50%" align="top" alt="Lead Generation"></a><a href="https://360elevate.com/ai-automation/"><img src="assets/ai.svg" width="50%" align="top" alt="AI Automation"></a></p>
 
 <h2 align="center">🚀 By the numbers</h2>
 
